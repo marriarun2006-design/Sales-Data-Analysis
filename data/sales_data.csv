@@ -1,0 +1,14 @@
+
+Order_ID,Date,Product,Category,Quantity,Price,Region
+1001,2026-01-05,Laptop,Electronics,2,50000,South
+1002,2026-01-08,Mobile,Electronics,3,20000,North
+1003,2026-01-12,Headphones,Accessories,5,1500,East
+1004,2026-02-02,Keyboard,Accessories,4,800,West
+1005,2026-02-10,Laptop,Electronics,1,50000,South
+1006,2026-02-15,Mobile,Electronics,2,20000,East
+1007,2026-03-03,Monitor,Electronics,3,12000,North
+1008,2026-03-09,Mouse,Accessories,6,500,West
+1009,2026-03-14,Headphones,Accessories,4,1500,South
+1010,2026-04-01,Laptop,Electronics,2,50000,East
+1011,2026-04-12,Mobile,Electronics,4,20000,West
+1012,2026-04-20,Monitor,Electronics,2,12000,North
